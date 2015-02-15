@@ -155,4 +155,4 @@ Note the presence of @bluenoc@ in @/sys/devices/@.
 
 h2. Troubleshooting
 
-This [[Troubleshooting|page]] contains some common error cases.
+This [[page|Troubleshooting]] contains some common error cases.

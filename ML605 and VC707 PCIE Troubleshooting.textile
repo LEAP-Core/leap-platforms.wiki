@@ -31,11 +31,11 @@ Note that during the reboot the FPGA must retain power, so as not to lose the pr
 
 </pre>
 
-Here, we see the magic number of the FPGA PCI-E device, 1be7:b100.  Also, note that the OS has loaded the bluenoc device.  This will happen if you have [[Linux_drivers|installed]] the bluenoc driver.
+Here, we see the magic number of the FPGA PCI-E device, 1be7:b100.  Also, note that the OS has loaded the bluenoc device.  This will happen if you have [[installed|Linux_drivers]] the bluenoc driver.
 
 h3. What to Program
 
-At programming time, [[leap:Leap-fpga-ctrl|leap-fpga-ctrl]] attempts to discover and program system devices.  Since bringing up a device typically involves interacting system-specific features, e.g. hardware, loading drivers, setting permissions, etc. leap-fpga-ctrl requires several scripts to inform it of how to take certain actions.  If leap-fpga-ctrl's configuration files are not correctly parameterized, programming can fail.
+At programming time, [[leap-fpga-ctrl|leap:Leap-fpga-ctrl]] attempts to discover and program system devices.  Since bringing up a device typically involves interacting system-specific features, e.g. hardware, loading drivers, setting permissions, etc. leap-fpga-ctrl requires several scripts to inform it of how to take certain actions.  If leap-fpga-ctrl's configuration files are not correctly parameterized, programming can fail.
 
 An example of such a failure is shown below:
 
@@ -67,7 +67,7 @@ SvfPlayDisplayComments false
 
 </pre>
 
-Here the error suggests that the device serial number for the FPGA is incorrect.  Programmer should examine LEAP's [[leap:Leap-fpga-ctrl#/etc/leap/config/|config]] to set the correct serial number.
+Here the error suggests that the device serial number for the FPGA is incorrect.  Programmer should examine LEAP's [[config|leap:Leap-fpga-ctrl#/etc/leap/config/]] to set the correct serial number.
 
 h2. PCIe
 

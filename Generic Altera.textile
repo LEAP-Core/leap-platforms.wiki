@@ -4,7 +4,7 @@ Altera provides good support for JTAG-based interfaces.  As result, LEAP support
 
 h2. Installing Altera Drivers
 
-A general description of setting up Altera boards can be found [[AirBlue:Altera| here]].  These instructions are sufficient to get the basic JTAG driver operational.
+A general description of setting up Altera boards can be found [[ here|AirBlue:Altera]].  These instructions are sufficient to get the basic JTAG driver operational.
 
 h2. Known Supported Boards
 
