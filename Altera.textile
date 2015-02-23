@@ -67,3 +67,6 @@ h2. Troubleshooting
 
 Excellent documentation on integrating the Altera tools with linux can be found "here":https://wiki.archlinux.org/index.php/Altera_Design_Software 
 
+The following are golden bitfiles for various platforms:
+
+* "DE3 -- hello_world":http://asim.csail.mit.edu/download/bitfiles/hello_hybrid_de3.sof  (20MB)
